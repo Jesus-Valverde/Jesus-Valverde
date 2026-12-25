@@ -8,7 +8,7 @@ Me alegra darte la bienvenida a mi README 📄
 
 ---
 
- ## 👉 Tutoriales y proyectos
+## 👉 Tutoriales y proyectos
 
 - 📝 **[Cómo personalizar tu README de perfil de GitHub](https://github.com/Jesus-Valverde/github-profile-readme-tutorial/blob/main/README.es.md)** — guía paso a paso con un caso de estudio real (el mío): badges, tarjetas de estadísticas, automatización de la serpiente y las trampas que nadie te cuenta. <br>
   *También en [inglés](https://github.com/Jesus-Valverde/github-profile-readme-tutorial#readme)*
@@ -17,7 +17,7 @@ Me alegra darte la bienvenida a mi README 📄
 
 ---
 
- ## 👨‍💻¿Quién soy?
+## 👨‍💻 ¿Quién soy?
  Esa es una muy buena pregunta. 😃 Soy de México <img src="https://hatscripts.github.io/circle-flags/flags/mx.svg" width="19" /> <br>
  Juego mucho y disfruto crear cosas geniales en mi computadora solo por diversión.
 
@@ -28,7 +28,7 @@ Finalmente, estudié la **Ingeniería en Sistemas** en la *Facultad de Informát
 
 ---
 
-##  🚀 Tecnologías con las que trabajo:
+## 🚀 Tecnologías con las que trabajo:
 
 <!-- Una sola URL en lugar de 11 badges (skills.syvixor.com se adapta solo a tema claro/oscuro; skillicons.dev no tiene íconos de React Router ni JWT). -->
 [![Mis tecnologías: HTML5, CSS3, JavaScript, MySQL, React, Vite, React Router, MUI, Python, Flask, JWT](https://skills.syvixor.com/api/icons?i=html,css,js,mysql,react,vite,reactrouter,mui,python,flask,jwt)](https://skills.syvixor.com)
@@ -37,22 +37,26 @@ Finalmente, estudié la **Ingeniería en Sistemas** en la *Facultad de Informát
 
 ## 📊 Estadísticas de GitHub
 
-<img alt="Estadísticas de GitHub de Jesval" src="https://github-readme-stats.vercel.app/api?username=Jesus-Valverde&show_icons=true&theme=tokyonight" align="top" width="48%" /> <img alt="Racha de contribuciones de Jesval" src="https://streak-stats.demolab.com?user=Jesus-Valverde&theme=tokyonight" align="top" width="51%" /> <br>
-
-<img alt="Lenguajes más usados en mis repositorios (calculado automáticamente)" src="https://github-readme-stats.vercel.app/api/top-langs/?username=Jesus-Valverde&layout=compact&theme=tokyonight&langs_count=8" align="top" width="48%" />
+<!-- Los SVG de estadísticas y lenguajes se generan localmente con .github/workflows/profile-summary-cards.yml -->
+<p align="center">
+  <img alt="Estadísticas de GitHub de Jesval" src="./profile-summary-card-output/tokyonight/3-stats.svg" align="top" width="48%" />
+  <img alt="Racha de contribuciones de Jesval" src="https://streak-stats.demolab.com?user=Jesus-Valverde&theme=tokyonight" align="top" width="48%" />
+  <br />
+  <img alt="Lenguajes más usados en mis repositorios (calculado automáticamente)" src="./profile-summary-card-output/tokyonight/1-repos-per-language.svg" align="top" width="48%" />
+</p>
 
 ---
 
 
-##  🧑‍💻Dónde practico programación:
+## 🧑‍💻 Dónde practico programación:
 
 [![FreeCodeCamp](https://img.shields.io/badge/Freecodecamp-%23123.svg?&style=for-the-badge&logo=freecodecamp&logoColor=green)](https://www.freecodecamp.org/jesval)  [![Exercism](https://img.shields.io/badge/Exercism-009CAB?style=for-the-badge&logo=exercism&logoColor=white)](https://exercism.org/profiles/Jesus-Valverde) [![Hackerrank](https://img.shields.io/badge/-Hackerrank-2EC866?style=for-the-badge&logo=HackerRank&logoColor=white)](https://www.hackerrank.com/profile/jesusvalverdeDev)
 
 ---
 
 
-##  📬  ¿Quieres contactarme? No dudes en dejar un mensaje 😉
-[![LinkedIn](https://img.shields.io/badge/linkedin-%230077B5.svg?style=for-the-badge&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/jes-val/) [![Linktree](https://img.shields.io/badge/linktree-1de9b6?style=for-the-badge&logo=linktree&logoColor=white)](https://linktr.ee/jes.val) [![Gmail](https://img.shields.io/badge/Gmail-D14836?style=for-the-badge&logo=gmail&logoColor=white)](mailto:jesusvalverde.dev@gmail.com) [![Patrocíname](https://img.shields.io/badge/Patrociname-blueviolet?style=for-the-badge&logo=githubsponsors&logoColor=white)](https://github.com/sponsors/Jesus-Valverde)
+## 📬 ¿Quieres contactarme? No dudes en dejar un mensaje 😉
+[![LinkedIn](https://img.shields.io/badge/linkedin-%230077B5.svg?style=for-the-badge&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/jes-val/) [![Linktree](https://img.shields.io/badge/linktree-1de9b6?style=for-the-badge&logo=linktree&logoColor=white)](https://linktr.ee/jes.val) [![Gmail](https://img.shields.io/badge/Gmail-D14836?style=for-the-badge&logo=gmail&logoColor=white)](mailto:jesusvalverde.dev@gmail.com) [![Patrocíname](https://img.shields.io/badge/Patroc%C3%ADname-blueviolet?style=for-the-badge&logo=githubsponsors&logoColor=white)](https://github.com/sponsors/Jesus-Valverde)
 
 ---
 
