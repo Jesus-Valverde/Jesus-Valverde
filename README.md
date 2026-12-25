@@ -39,10 +39,7 @@ Finally, I studied **B.S. in Systems Engineering** at *Facultad de Informática 
 
 <!-- Stats & Top Languages SVGs are generated locally by .github/workflows/profile-summary-cards.yml -->
 <p align="center">
-  <img alt="Jesval's GitHub stats" src="./profile-summary-card-output/tokyonight/3-stats.svg" align="top" width="48%" />
-  <img alt="Jesval's contribution streak" src="https://streak-stats.demolab.com?user=Jesus-Valverde&theme=tokyonight" align="top" width="48%" />
-  <br />
-  <img alt="Most used languages in my repositories (automatically computed)" src="./profile-summary-card-output/tokyonight/1-repos-per-language.svg" align="top" width="48%" />
+  <img alt="Jesval's GitHub stats" src="./profile-summary-card-output/tokyonight/3-stats.svg" align="middle" width="28%" /><img alt="Jesval's contribution streak" src="https://streak-stats.demolab.com?user=Jesus-Valverde&theme=tokyonight" align="middle" width="42%" /><img alt="Most used languages in my repositories (automatically computed)" src="./profile-summary-card-output/tokyonight/1-repos-per-language.svg" align="middle" width="28%" />
 </p>
 
 ---

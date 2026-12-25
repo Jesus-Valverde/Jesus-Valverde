@@ -39,10 +39,7 @@ Finalmente, estudié la **Ingeniería en Sistemas** en la *Facultad de Informát
 
 <!-- Los SVG de estadísticas y lenguajes se generan localmente con .github/workflows/profile-summary-cards.yml -->
 <p align="center">
-  <img alt="Estadísticas de GitHub de Jesval" src="./profile-summary-card-output/tokyonight/3-stats.svg" align="top" width="48%" />
-  <img alt="Racha de contribuciones de Jesval" src="https://streak-stats.demolab.com?user=Jesus-Valverde&theme=tokyonight" align="top" width="48%" />
-  <br />
-  <img alt="Lenguajes más usados en mis repositorios (calculado automáticamente)" src="./profile-summary-card-output/tokyonight/1-repos-per-language.svg" align="top" width="48%" />
+  <img alt="Estadísticas de GitHub de Jesval" src="./profile-summary-card-output/tokyonight/3-stats.svg" align="middle" width="28%" /><img alt="Racha de contribuciones de Jesval" src="https://streak-stats.demolab.com?user=Jesus-Valverde&theme=tokyonight" align="middle" width="42%" /><img alt="Lenguajes más usados en mis repositorios (calculado automáticamente)" src="./profile-summary-card-output/tokyonight/1-repos-per-language.svg" align="middle" width="28%" />
 </p>
 
 ---
